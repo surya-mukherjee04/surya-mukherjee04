@@ -3,13 +3,13 @@
 
 Email Me 👉 ✉️ **suryamukherjee814@gmail.com** For Collaboration/Project or Anything Else. 😊😊
 
-- 🔭 **I’m currently working on:** Enter your project info here
-- 🌱 **I’m currently learning:** Enter your tech here
-- 👯 **I’m looking to collaborate on:** Enter your project name and info
-- 🤔 **I’m looking for help with:** Your project here
-- 💬 **Ask me about:** Collaboration, Tech Support
+- 🔭 **I’m currently working on:** AIRWISE+ (AI & IoT-based Air Quality Monitoring), TraceX AI, and AI-driven Cybersecurity projects.
+- 🌱 **I’m currently learning:** Data Structures & Algorithms (DSA), C Programming, Python, Java, Cybersecurity, AI/ML, and Blockchain Development.
+- 👯 **I’m looking to collaborate on:**  Open-source projects related to Cybersecurity, Artificial Intelligence, Machine Learning, and Software Development.
+- 🤔 **I’m looking for help with:** Building scalable software solutions, AI-powered applications, and real-world cybersecurity systems.
+- 💬 **Ask me about:** Collaboration, Tech Support,C Programming, DSA, Cybersecurity, AI/ML, GitHub, and Project Development.
 - 📫 **How to reach me:** Enter your email here
-- 😄 **Pronouns:** Imran Sir
+- 😄 **Pronouns:** Surya Mukherjee
 - ⚡ **Fun fact:** I Love Tech and Tech Love Me
 
 ## 🔗 I am a CSE Student. 😊😊
